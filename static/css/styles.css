@@ -233,11 +233,27 @@ kbd { padding: 4px 7px; border: 1px solid var(--line); border-bottom-width: 3px;
 .auth-foot { color: var(--muted); }
 .auth-foot a { color: var(--leaf); font-weight: 700; }
 
-.site-footer { margin-top: 30px; padding-block: 50px; border-top: 1px solid var(--line); background: rgba(248,250,245,.7); }
+.site-footer { margin-top: 12px; padding-block: 18px; border-top: 1px solid var(--line); background: rgba(248,250,245,.7); }
 .footer-grid { display: flex; justify-content: space-between; gap: 30px; }
 .footer-brand { margin-bottom: 10px; }
-.site-footer p { margin: 0; color: var(--muted); font-size: 13px; }
+.site-footer p {
+  margin: 0;
+  color: #080a08;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-shadow: 0 1px 0 rgba(255,255,255,.85), 0 2px 3px rgba(0,0,0,.2);
+}
+.site-footer p a {
+  color: #050605;
+  font-weight: 800;
+  text-shadow: inherit;
+}
 .footer-links { display: flex; gap: 26px; align-items: center; color: var(--muted); font-size: 13px; font-weight: 700; }
+
+@media (max-width: 720px) {
+  .site-footer { margin-top: 8px; padding-block: 12px; }
+}
 
 @media (max-width: 980px) {
   .hero { min-height: auto; grid-template-columns: 1fr; padding-top: 60px; }
